@@ -1,0 +1,20 @@
+# Questo file configura l'analizzatore statico di Dart per identificare problemi nel codice.
+# Per maggiori informazioni, vedi: https://dart.dev/guides/language/analysis-options
+
+# Include le regole di linting raccomandate per i progetti Flutter.
+include: package:flutter_lints/flutter.yaml
+
+# === LA TUA MODIFICA VA QUI ===
+analyzer:
+  exclude:
+    # Dice all'analizzatore di ignorare completamente questi file.
+    # Il pattern '**/' significa "in qualsiasi sottocartella".
+    # '*.g.dart' significa "qualsiasi file che finisce con .g.dart".
+    - '**/*.g.dart'
+
+linter:
+  rules:
+    # Qui puoi aggiungere o disabilitare regole specifiche di linting per il tuo codice.
+    # Esempio:
+    # avoid_print: false  # disabilita l'avviso per l'uso di print()
+    # prefer_single_quotes: true  # forza l'uso di apici singoli

@@ -1,0 +1,96 @@
+name: registrovolta_front
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations: # <-- AGGIUNGI QUESTA
+    sdk: flutter     
+    
+   # Per le chiamate HTTP
+  dio: ^5.4.3+1
+
+  # Per la gestione dello stato e dependency injection
+  flutter_riverpod: ^2.5.1
+
+  # Per la navigazione avanzata (routing)
+  go_router: ^14.0.2
+
+  # Per la memorizzazione sicura del token
+  flutter_secure_storage: ^9.1.1 
+  # NOTA: flutter_secure_storage usa le API del browser (window.localStorage)
+  # per il web, che non è "secure" come su mobile. Per una maggiore sicurezza
+  # in scenari di produzione, il token dovrebbe essere memorizzato in memoria
+  # o in un cookie HttpOnly gestito dal backend. Per questo esempio,
+  # useremo lo storage standard per semplicità.
+
+  # Pacchetto per l'esecuzione di task di build e generazione codice
+  build_runner: ^2.4.9
+  
+  # Il generatore di codice specifico per Riverpod
+  riverpod_generator: ^2.4.0
+
+  riverpod_annotation: ^2.4.0
+
+  cupertino_icons: ^1.0.8
+
+  universal_html: ^2.2.4
+
+  jwt_decoder: ^2.0.1
+
+  # Per usare font personalizzati e moderni, come il Roboto che abbiamo impostato
+  google_fonts: ^6.2.1
+
+  # Per la formattazione di date (usato nel DatePicker) e altre utility di internazionalizzazione
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+
+# The following section is specific to Flutter packages.
+flutter:
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  # assets:
+  #   - images/a_dot_burr.jpeg
+  #   - images/a_dot_ham.jpeg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
